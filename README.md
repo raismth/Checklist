@@ -20,7 +20,9 @@
 - Annotate and justify placements
 ## High Fidelity UI Designs
 - Produce detailed designs
-- Choose and apply a consistent colour pallete
+- Choose and apply a consistent colour pallete 
+      -https://webaim.org/resources/contrastchecker/
+      - https://coolors.co/
 - Apply branding
 - Ensure consistent typography
 ## Accesibility Compliance

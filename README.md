@@ -1,4 +1,4 @@
-# Checklist
+# Activity B Checklist
 ## Understanding Requirments
 - Identify target audience
 - List functional requirments
